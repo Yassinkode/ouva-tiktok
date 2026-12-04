@@ -3203,12 +3203,26 @@
   "backlog": "spot/9",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b124b5424aa0e57430d8f04",
   "url": null,
   "scheduledFor": "2026-12-04T17:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7715495568134425895",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgiMk_vBclW/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-04_21h",
@@ -3222,12 +3236,26 @@
   "backlog": "spot/10",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b12e04686bbf5af1633bc36",
   "url": null,
   "scheduledFor": "2026-12-04T20:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7715541858826472743",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgihGR_S6w1/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-05_12h",
@@ -3245,6 +3273,44 @@
   "postId": "6b12e8c6ae413db5f0ba029e",
   "url": null,
   "scheduledFor": "2026-12-05T11:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-05_18h",
+  "date": "2026-12-05",
+  "slot": "18h",
+  "title": "Avant / après OùVa 📊",
+  "format": "spot",
+  "hook": "Avant, je n'avais aucune idée de mes semaines.",
+  "firstScene": "dream",
+  "caption": "Avant / après OùVa 📊\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appli #productivite #etudiant",
+  "backlog": "spot/12",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b134697b90cffcff29c1f8c",
+  "url": null,
+  "scheduledFor": "2026-12-05T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-05_21h",
+  "date": "2026-12-05",
+  "slot": "21h",
+  "title": "Le chrono qui démarre quand j'arrive",
+  "format": "spot",
+  "hook": "Je pousse la porte de la salle…",
+  "firstScene": "chrono",
+  "caption": "Le chrono qui démarre quand j'arrive\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #organisation #suividutemps",
+  "backlog": "spot/13",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b134b85d5f49779db28617e",
+  "url": null,
+  "scheduledFor": "2026-12-05T20:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
