@@ -3157,5 +3157,43 @@
     "error": null
    }
   ]
+ },
+ {
+  "id": "2026-12-04_12h",
+  "date": "2026-12-04",
+  "slot": "12h",
+  "title": "Mon objectif salle a changé ma semaine 🏋️",
+  "format": "spot",
+  "hook": "Depuis que je vois mes heures de salle, j'y vais deux fois plus.",
+  "firstScene": "compare",
+  "caption": "Mon objectif salle a changé ma semaine 🏋️\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appli #productivite #etudiant",
+  "backlog": "spot/8",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b12474dc7a2c4055d317c56",
+  "url": null,
+  "scheduledFor": "2026-12-04T11:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-04_18h",
+  "date": "2026-12-04",
+  "slot": "18h",
+  "title": "Ma semaine en couleurs 🎨",
+  "format": "spot",
+  "hook": "Voici ma semaine… en couleurs.",
+  "firstScene": "heat",
+  "caption": "Ma semaine en couleurs 🎨\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #organisation #suividutemps",
+  "backlog": "spot/9",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b124b5424aa0e57430d8f04",
+  "url": null,
+  "scheduledFor": "2026-12-04T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
  }
 ]
