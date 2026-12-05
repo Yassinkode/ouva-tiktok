@@ -3269,12 +3269,26 @@
   "backlog": "spot/11",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b12e8c6ae413db5f0ba029e",
   "url": null,
   "scheduledFor": "2026-12-05T11:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7715773851115818279",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgkIIUUwh_2/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-05_18h",
@@ -3288,12 +3302,26 @@
   "backlog": "spot/12",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b134697b90cffcff29c1f8c",
   "url": null,
   "scheduledFor": "2026-12-05T17:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7715866526452174113",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgkxSEFO3yU/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-05_21h",
@@ -3349,6 +3377,25 @@
   "postId": "6b13d0587055e2e68b5422e6",
   "url": null,
   "scheduledFor": "2026-12-06T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-06_21h",
+  "date": "2026-12-06",
+  "slot": "21h",
+  "title": "Pourquoi j'ai arrêté de deviner 🤔",
+  "format": "spot",
+  "hook": "J'en avais marre de deviner où passaient mes journées.",
+  "firstScene": "dream",
+  "caption": "Pourquoi j'ai arrêté de deviner 🤔\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appli #productivite #etudiant",
+  "backlog": "spot/16",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b145e0b134e792c02da79b1",
+  "url": null,
+  "scheduledFor": "2026-12-06T20:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
