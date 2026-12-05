@@ -3313,5 +3313,43 @@
   "scheduledFor": "2026-12-05T20:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-06_12h",
+  "date": "2026-12-06",
+  "slot": "12h",
+  "title": "Un ticket de caisse… pour ta semaine 🧾",
+  "format": "spot",
+  "hook": "Imagine un ticket de caisse… mais pour ta semaine.",
+  "firstScene": "ticket",
+  "caption": "Un ticket de caisse… pour ta semaine 🧾\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #iphone #habitudes #startup",
+  "backlog": "spot/15",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b13cb7a3a80dc27ac883d19",
+  "url": null,
+  "scheduledFor": "2026-12-06T11:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-06_18h",
+  "date": "2026-12-06",
+  "slot": "18h",
+  "title": "J'ai mesuré ma semaine au chrono près ⏱️",
+  "format": "spot",
+  "hook": "Cette semaine, j'ai mesuré tout mon temps, au chrono près.",
+  "firstScene": "chrono",
+  "caption": "J'ai mesuré ma semaine au chrono près ⏱️\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #productivite #organisation",
+  "backlog": "spot/14",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b13d0587055e2e68b5422e6",
+  "url": null,
+  "scheduledFor": "2026-12-06T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
  }
 ]
