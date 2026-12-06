@@ -3431,5 +3431,43 @@
   "scheduledFor": "2026-12-07T11:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-07_18h",
+  "date": "2026-12-07",
+  "slot": "18h",
+  "title": "J'ai créé l'appli que je voulais",
+  "format": "spot",
+  "hook": "Je voulais une appli simple : savoir où passe mon temps, sans rien faire.",
+  "firstScene": "dream",
+  "caption": "J'ai créé l'appli que je voulais\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #organisation #suividutemps",
+  "backlog": "spot/17",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b151c5820d1a40db4e7736a",
+  "url": null,
+  "scheduledFor": "2026-12-07T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-07_21h",
+  "date": "2026-12-07",
+  "slot": "21h",
+  "title": "Tu progresses ou tu stagnes ? 📈",
+  "format": "spot",
+  "hook": "Tu progresses, ou tu stagnes ? Moi, je le sais chaque semaine.",
+  "firstScene": "compare",
+  "caption": "Tu progresses ou tu stagnes ? 📈\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #iphone #habitudes #startup",
+  "backlog": "spot/19",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b15224ba83d0d245f81322b",
+  "url": null,
+  "scheduledFor": "2026-12-07T20:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
  }
 ]
