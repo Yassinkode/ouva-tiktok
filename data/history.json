@@ -3335,12 +3335,26 @@
   "backlog": "spot/13",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b134b85d5f49779db28617e",
   "url": null,
   "scheduledFor": "2026-12-05T20:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7715912520678001953",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DglFzYliUgp/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-06_12h",
@@ -3396,6 +3410,25 @@
   "postId": "6b145e0b134e792c02da79b1",
   "url": null,
   "scheduledFor": "2026-12-06T20:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-07_12h",
+  "date": "2026-12-07",
+  "slot": "12h",
+  "title": "Mon dimanche soir préféré 🧾",
+  "format": "spot",
+  "hook": "Le dimanche soir, j'ouvre mon ticket de la semaine.",
+  "firstScene": "ticket",
+  "caption": "Mon dimanche soir préféré 🧾\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #productivite #organisation",
+  "backlog": "spot/18",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b14af8c1417e22a1973b3fa",
+  "url": null,
+  "scheduledFor": "2026-12-07T11:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
