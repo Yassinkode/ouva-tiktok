@@ -3467,12 +3467,26 @@
   "backlog": "spot/18",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b14af8c1417e22a1973b3fa",
   "url": null,
   "scheduledFor": "2026-12-07T11:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7716515569649929505",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgpRnQoJUpR/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-07_18h",
@@ -3528,6 +3542,44 @@
   "postId": "6b1602d360dff73e447180c5",
   "url": null,
   "scheduledFor": "2026-12-08T11:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-08_18h",
+  "date": "2026-12-08",
+  "slot": "18h",
+  "title": "J'ai dessiné cette appli sur un cahier ✏️",
+  "format": "spot",
+  "hook": "Cette appli, je l'ai d'abord dessinée sur un cahier.",
+  "firstScene": "create",
+  "caption": "J'ai dessiné cette appli sur un cahier ✏️\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #organisation #suividutemps",
+  "backlog": "spot/21",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b16c03ae694d053495fd233",
+  "url": null,
+  "scheduledFor": "2026-12-08T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-08_21h",
+  "date": "2026-12-08",
+  "slot": "21h",
+  "title": "Mon écran verrouillé le sait 🔒",
+  "format": "spot",
+  "hook": "Mon écran verrouillé sait exactement depuis quand je suis ici.",
+  "firstScene": "widgets",
+  "caption": "Mon écran verrouillé le sait 🔒\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #productivite #organisation",
+  "backlog": "spot/22",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b16c568abaf7ca6caf9fe31",
+  "url": null,
+  "scheduledFor": "2026-12-08T20:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
