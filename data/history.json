@@ -3434,12 +3434,26 @@
   "backlog": "spot/16",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b145e0b134e792c02da79b1",
   "url": null,
   "scheduledFor": "2026-12-06T20:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7716283825696902433",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgnqnqnoaFa/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-07_12h",
@@ -3495,6 +3509,25 @@
   "postId": "6b15224ba83d0d245f81322b",
   "url": null,
   "scheduledFor": "2026-12-07T20:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-08_12h",
+  "date": "2026-12-08",
+  "slot": "12h",
+  "title": "Une journée, minute par minute ⏳",
+  "format": "spot",
+  "hook": "Voici ma journée d'hier, minute par minute.",
+  "firstScene": "timeline",
+  "caption": "Une journée, minute par minute ⏳\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appli #productivite #etudiant",
+  "backlog": "spot/20",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b1602d360dff73e447180c5",
+  "url": null,
+  "scheduledFor": "2026-12-08T11:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
