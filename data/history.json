@@ -3500,12 +3500,26 @@
   "backlog": "spot/17",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b151c5820d1a40db4e7736a",
   "url": null,
   "scheduledFor": "2026-12-07T17:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7716608516844195111",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dgp6y1QgOvl/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-07_21h",
@@ -3519,12 +3533,26 @@
   "backlog": "spot/19",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b15224ba83d0d245f81322b",
   "url": null,
   "scheduledFor": "2026-12-07T20:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7716654701533547809",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgqPTrWBTw0/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-08_12h",
@@ -3580,6 +3608,44 @@
   "postId": "6b16c568abaf7ca6caf9fe31",
   "url": null,
   "scheduledFor": "2026-12-08T20:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-09_12h",
+  "date": "2026-12-09",
+  "slot": "12h",
+  "title": "Cette carte, c'est ma vie 🗺️",
+  "format": "spot",
+  "hook": "Cette carte, c'est ma vie de la semaine.",
+  "firstScene": "heat",
+  "caption": "Cette carte, c'est ma vie 🗺️\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #iphone #habitudes #startup",
+  "backlog": "spot/23",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b178e3f7fcfb403ffc4976c",
+  "url": null,
+  "scheduledFor": "2026-12-09T11:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-09_18h",
+  "date": "2026-12-09",
+  "slot": "18h",
+  "title": "Mon mois en un coup d'œil 📅",
+  "format": "spot",
+  "hook": "Voici mon mois entier, en un coup d'œil.",
+  "firstScene": "detailed",
+  "caption": "Mon mois en un coup d'œil 📅\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appli #productivite #etudiant",
+  "backlog": "spot/24",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b179380d1c982c8d90efa61",
+  "url": null,
+  "scheduledFor": "2026-12-09T17:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
