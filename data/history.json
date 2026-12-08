@@ -3566,12 +3566,26 @@
   "backlog": "spot/20",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b1602d360dff73e447180c5",
   "url": null,
   "scheduledFor": "2026-12-08T11:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7716886684582890791",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dgr2bRsyuk0/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-08_18h",
@@ -3585,12 +3599,26 @@
   "backlog": "spot/21",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b16c03ae694d053495fd233",
   "url": null,
   "scheduledFor": "2026-12-08T17:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7716979744926879009",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgsfqJ-uDZY/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-08_21h",
@@ -3646,6 +3674,25 @@
   "postId": "6b179380d1c982c8d90efa61",
   "url": null,
   "scheduledFor": "2026-12-09T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-09_21h",
+  "date": "2026-12-09",
+  "slot": "21h",
+  "title": "Mon taf me prend combien, vraiment ? 💼",
+  "format": "spot",
+  "hook": "Le travail, ça me prend combien d'heures par semaine, vraiment ?",
+  "firstScene": "statsTitle",
+  "caption": "Mon taf me prend combien, vraiment ? 💼\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #organisation #suividutemps",
+  "backlog": "spot/25",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b185a48200fc2d4cf1d0200",
+  "url": null,
+  "scheduledFor": "2026-12-09T20:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
