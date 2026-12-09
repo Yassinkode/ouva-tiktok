@@ -3665,12 +3665,26 @@
   "backlog": "spot/23",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b178e3f7fcfb403ffc4976c",
   "url": null,
   "scheduledFor": "2026-12-09T11:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7717257804150557985",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgubMFsSqXo/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-09_18h",
@@ -3684,12 +3698,26 @@
   "backlog": "spot/24",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b179380d1c982c8d90efa61",
   "url": null,
   "scheduledFor": "2026-12-09T17:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7717350933713194273",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgvEe2xhOIA/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-09_21h",
@@ -3703,12 +3731,26 @@
   "backlog": "spot/25",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b185a48200fc2d4cf1d0200",
   "url": null,
   "scheduledFor": "2026-12-09T20:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7717397289316158759",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgvZFdMPtW8/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-10_12h",
@@ -3745,6 +3787,44 @@
   "postId": "6b18f8489d36b6d3a8108ca9",
   "url": null,
   "scheduledFor": "2026-12-10T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-10_21h",
+  "date": "2026-12-10",
+  "slot": "21h",
+  "title": "Où j'ai passé mon week-end ? 📍",
+  "format": "spot",
+  "hook": "Mon week-end, lieu par lieu.",
+  "firstScene": "timeline",
+  "caption": "Où j'ai passé mon week-end ? 📍\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appli #productivite #etudiant",
+  "backlog": "spot/28",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b19cf1debf5f03fa0490f67",
+  "url": null,
+  "scheduledFor": "2026-12-10T20:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-11_12h",
+  "date": "2026-12-11",
+  "slot": "12h",
+  "title": "Le jour où j'ai vu mes chiffres 😳",
+  "format": "spot",
+  "hook": "Le jour où j'ai vu mes vrais chiffres, j'ai tout changé.",
+  "firstScene": "detailed",
+  "caption": "Le jour où j'ai vu mes chiffres 😳\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #organisation #suividutemps",
+  "backlog": "spot/29",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b19d6be28414a859eb67e8b",
+  "url": null,
+  "scheduledFor": "2026-12-11T11:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
