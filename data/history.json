@@ -3632,12 +3632,26 @@
   "backlog": "spot/22",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b16c568abaf7ca6caf9fe31",
   "url": null,
   "scheduledFor": "2026-12-08T20:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7717025718344928545",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dgs0E44Nm-t/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-09_12h",
@@ -3693,6 +3707,44 @@
   "postId": "6b185a48200fc2d4cf1d0200",
   "url": null,
   "scheduledFor": "2026-12-09T20:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-10_12h",
+  "date": "2026-12-10",
+  "slot": "12h",
+  "title": "Bibli : objectif 20 h, réalité ? 📚",
+  "format": "spot",
+  "hook": "Objectif de la semaine : vingt heures à la bibli.",
+  "firstScene": "dream",
+  "caption": "Bibli : objectif 20 h, réalité ? 📚\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #productivite #organisation",
+  "backlog": "spot/26",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b18f30b58aafb17406c261b",
+  "url": null,
+  "scheduledFor": "2026-12-10T11:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-10_18h",
+  "date": "2026-12-10",
+  "slot": "18h",
+  "title": "L'appli qui sait où tu es… pour toi seul 🤫",
+  "format": "spot",
+  "hook": "Une appli qui sait où tu passes ton temps… et qui le garde pour toi.",
+  "firstScene": "auto",
+  "caption": "L'appli qui sait où tu es… pour toi seul 🤫\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #iphone #habitudes #startup",
+  "backlog": "spot/27",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b18f8489d36b6d3a8108ca9",
+  "url": null,
+  "scheduledFor": "2026-12-10T17:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
