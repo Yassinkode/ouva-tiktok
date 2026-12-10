@@ -3764,12 +3764,26 @@
   "backlog": "spot/26",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b18f30b58aafb17406c261b",
   "url": null,
   "scheduledFor": "2026-12-10T11:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7717629479417285927",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgxAOO4MvoG/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-10_18h",
@@ -3825,6 +3839,44 @@
   "postId": "6b19d6be28414a859eb67e8b",
   "url": null,
   "scheduledFor": "2026-12-11T11:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-11_18h",
+  "date": "2026-12-11",
+  "slot": "18h",
+  "title": "Combien d'heures tu passes chez toi ? 🏠",
+  "format": "spot",
+  "hook": "Petite question : combien d'heures tu passes chez toi par semaine ?",
+  "firstScene": "real",
+  "caption": "Combien d'heures tu passes chez toi ? 🏠\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #productivite #organisation",
+  "backlog": "spot/30",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b1abf2506f5473dc7c97bfc",
+  "url": null,
+  "scheduledFor": "2026-12-11T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-11_21h",
+  "date": "2026-12-11",
+  "slot": "21h",
+  "title": "Ce que mon téléphone ne me disait pas 📱",
+  "format": "spot",
+  "hook": "Mon téléphone me dit tout sur mon temps d'écran.",
+  "firstScene": "screen",
+  "caption": "Ce que mon téléphone ne me disait pas 📱\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #iphone #habitudes #startup",
+  "backlog": "spot/31",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b1ac4d6ef3b45f5ed984a66",
+  "url": null,
+  "scheduledFor": "2026-12-11T20:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
