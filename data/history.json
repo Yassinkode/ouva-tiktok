@@ -3797,12 +3797,26 @@
   "backlog": "spot/27",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b18f8489d36b6d3a8108ca9",
   "url": null,
   "scheduledFor": "2026-12-10T17:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7717721570759707943",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/DgxpK0rNtEX/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-10_21h",
@@ -3816,12 +3830,26 @@
   "backlog": "spot/28",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b19cf1debf5f03fa0490f67",
   "url": null,
   "scheduledFor": "2026-12-10T20:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7717768335512849697",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dgx92G0PDwf/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-11_12h",
@@ -3877,6 +3905,44 @@
   "postId": "6b1ac4d6ef3b45f5ed984a66",
   "url": null,
   "scheduledFor": "2026-12-11T20:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-12_12h",
+  "date": "2026-12-12",
+  "slot": "12h",
+  "title": "Le widget que tout le monde me demande 📲",
+  "format": "spot",
+  "hook": "Tout le monde me demande ce widget sur mon écran verrouillé.",
+  "firstScene": "widgets",
+  "caption": "Le widget que tout le monde me demande 📲\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appli #productivite #etudiant",
+  "backlog": "spot/32",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b1baf5898ecaf175e1cdc35",
+  "url": null,
+  "scheduledFor": "2026-12-12T11:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-12_18h",
+  "date": "2026-12-12",
+  "slot": "18h",
+  "title": "14 jours d'affilée 🔥",
+  "format": "spot",
+  "hook": "Quatorze jours d'affilée sans rater une journée.",
+  "firstScene": "streak",
+  "caption": "14 jours d'affilée 🔥\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #organisation #suividutemps",
+  "backlog": "spot/33",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b1bb472cbc0da452998f8a3",
+  "url": null,
+  "scheduledFor": "2026-12-12T17:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
