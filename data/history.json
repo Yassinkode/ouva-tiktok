@@ -3962,12 +3962,26 @@
   "backlog": "spot/32",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b1baf5898ecaf175e1cdc35",
   "url": null,
   "scheduledFor": "2026-12-12T11:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7718371198379314465",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dg2JmYasnEg/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-12_18h",
@@ -3981,12 +3995,26 @@
   "backlog": "spot/33",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b1bb472cbc0da452998f8a3",
   "url": null,
   "scheduledFor": "2026-12-12T17:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7718464054750104865",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dg2y0Xby4v9/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-12_21h",
