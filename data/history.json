@@ -3863,12 +3863,26 @@
   "backlog": "spot/29",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b19d6be28414a859eb67e8b",
   "url": null,
   "scheduledFor": "2026-12-11T11:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7718000242179788065",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dgzk2oEhboN/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-11_18h",
@@ -3882,12 +3896,26 @@
   "backlog": "spot/30",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b1abf2506f5473dc7c97bfc",
   "url": null,
   "scheduledFor": "2026-12-11T17:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7718092923451067681",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dg0OAt6TSbS/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-11_21h",
@@ -3901,12 +3929,26 @@
   "backlog": "spot/31",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b1ac4d6ef3b45f5ed984a66",
   "url": null,
   "scheduledFor": "2026-12-11T20:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7718139370464677153",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dg0ipXEBaxh/",
+    "error": null
+   }
+  ]
  },
  {
   "id": "2026-12-12_12h",
@@ -3943,6 +3985,44 @@
   "postId": "6b1bb472cbc0da452998f8a3",
   "url": null,
   "scheduledFor": "2026-12-12T17:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-12_21h",
+  "date": "2026-12-12",
+  "slot": "21h",
+  "title": "Pas de bouton start, pas de stop ⏯️",
+  "format": "spot",
+  "hook": "Pas de bouton start. Pas de bouton stop.",
+  "firstScene": "chrono",
+  "caption": "Pas de bouton start, pas de stop ⏯️\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #appiphone #productivite #organisation",
+  "backlog": "spot/34",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b1cb7ebaad1bf39fe504ea6",
+  "url": null,
+  "scheduledFor": "2026-12-12T20:00:00.000Z",
+  "via": "zernio",
+  "where": "TikTok + Instagram"
+ },
+ {
+  "id": "2026-12-13_12h",
+  "date": "2026-12-13",
+  "slot": "12h",
+  "title": "Le temps, c'est la seule chose qu'on ne récupère pas ⌛",
+  "format": "spot",
+  "hook": "Le temps, c'est la seule chose qu'on ne récupère jamais.",
+  "firstScene": "dream",
+  "caption": "Le temps, c'est la seule chose qu'on ne récupère pas ⌛\n\nGratuit sur l'App Store : tape « OùVa » 📲\n\n#ouva #iphone #habitudes #startup",
+  "backlog": "spot/35",
+  "style": 5,
+  "voice": "eleven_v4",
+  "status": "scheduled",
+  "postId": "6b1cbc94e09526d691648c50",
+  "url": null,
+  "scheduledFor": "2026-12-13T11:00:00.000Z",
   "via": "zernio",
   "where": "TikTok + Instagram"
  }
