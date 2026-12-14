@@ -4061,11 +4061,25 @@
   "backlog": "spot/35",
   "style": 5,
   "voice": "eleven_v4",
-  "status": "scheduled",
+  "status": "published",
   "postId": "6b1cbc94e09526d691648c50",
   "url": null,
   "scheduledFor": "2026-12-13T11:00:00.000Z",
   "via": "zernio",
-  "where": "TikTok + Instagram"
+  "where": "TikTok + Instagram",
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "status": "published",
+    "url": "https://www.tiktok.com/@ouva_app/video/7718742201219534113",
+    "error": null
+   },
+   {
+    "platform": "instagram",
+    "status": "published",
+    "url": "https://www.instagram.com/reel/Dg4uW3HhN3-/",
+    "error": null
+   }
+  ]
  }
 ]
